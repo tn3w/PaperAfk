@@ -1,26 +1,17 @@
-# PaperAfk Configuration
+afk-world-name: afk_world   # recreated empty on every server start
+room-size: 10               # blocks, minimum 8
+room-distance: 100          # blocks between rooms
 
-# World settings
-afk-world-name: "afk_world"  # Name of the separate world where AFK rooms are created
+require-afk-permission: false        # /afk needs paperafk.afk
+require-afk-other-permission: true   # /afk <player> needs paperafk.afk.other
 
-# Room settings
-room-size: 10                # Size of each player's AFK room in blocks (10 = 10x10)
-room-distance: 100           # Distance between player AFK rooms to prevent overlap
+afk-indicator: zZ           # shown after AFK names in the tab list
 
-# Permission settings
-require-afk-permission: false      # Whether players need 'paperafk.afk' permission to use /afk
-require-afk-other-permission: true # Whether staff need 'paperafk.afk.other' permission to toggle AFK on other players
-
-# Display settings
-afk-indicator: "zZ"          # Text to display next to AFK players in the tab list
-
-# Auto-AFK settings
 auto-afk:
-  enabled: true              # Whether players are automatically marked as AFK after inactivity
-  time-minutes: 5            # Time in minutes before a player is automatically marked as AFK
-  show-overlay: true         # Whether to show an overlay on the screen when auto-AFK is triggered
+  enabled: true
+  time-minutes: 5
+  show-overlay: true        # title shown until the player returns
 
-# Combat settings
 combat:
-  cooldown-seconds: 30       # Time in seconds a player must wait after combat before using /afk
-  admin-bypass: true         # Whether administrators can bypass the combat cooldown
+  cooldown-seconds: 30      # no /afk this long after PvP
+  admin-bypass: true        # paperafk.bypass.combat skips the cooldown

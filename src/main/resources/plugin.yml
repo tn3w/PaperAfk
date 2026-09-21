@@ -1,17 +1,20 @@
 name: PaperAfk
-version: '1.0'
+version: '${version}'
 main: dev.tn3w.paperafk.PaperAfk
 api-version: '1.21'
-description: Afk plugin for Minecraft
+description: Personal AFK rooms with music
 authors: [TN3W]
 commands:
   afk:
-    description: Go afk or toggle afk status
+    description: Toggle AFK, or toggle another player
     usage: /afk [player]
 permissions:
   paperafk.afk:
-    description: Allows player to use afk command
+    description: Use /afk when require-afk-permission is true
     default: true
   paperafk.afk.other:
-    description: Allows admin to toggle afk status for other players
+    description: Toggle AFK for other players
+    default: op
+  paperafk.bypass.combat:
+    description: Use /afk during combat cooldown
     default: op
